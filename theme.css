@@ -1,0 +1,100 @@
+/* ===== VogueLane Beauty: dewy, botanical, soft. Sage, peach, pearl, forest. ===== */
+:root{
+  --ink:#15281e;--muted:#5d6e62;--subtle:#93a095;--page:#f5f7f3;--white:#fff;
+  --line:#dfe6dc;--soft:#ecf1e9;--danger:#b3261e;--radius:20px;
+  --forest:#1b3a2a;--sage:#7f9c82;--peach:#f1c4b0;--blush:#f8e3d9;
+  --display:"Gilda Display","Cormorant Garamond",Georgia,serif;
+  font-family:"Albert Sans","Helvetica Neue",Arial,sans-serif;
+}
+body{background:radial-gradient(900px 480px at 90% -5%,#f8e3d9aa,transparent 62%),radial-gradient(800px 500px at -5% 100%,#dbe8d6aa,transparent 60%),var(--page);background-attachment:fixed}
+::selection{background:#cfe0cc}
+:focus-visible{outline:2px solid var(--sage);outline-offset:3px}
+html{scrollbar-width:thin;scrollbar-color:#b9cdb3 transparent}
+p{line-height:1.7}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+
+/* Type */
+h1,h2,h3,.side-brand b,.auth-brand b,.store-brand,.store-title,.detail-price,.auth-stat b,.modal h2,.summary-total{font-family:var(--display);font-weight:400;letter-spacing:0}
+h1{font-size:34px;line-height:1.15}
+h2{font-size:20px}
+h3{font-size:20px}
+.eyebrow{color:#4f7358;font-size:10.5px;font-weight:600;letter-spacing:.2em;text-transform:uppercase}
+.eyebrow.light{color:#a9c5ad}
+
+/* Shapes: soft, rounded, pill buttons */
+.card,.modal,.notif-menu,.account-pop,.notice-box{border-radius:22px}
+.card{box-shadow:0 10px 30px #1b3a2a0d}
+.modal{box-shadow:0 30px 70px #1b3a2a33}
+.modal-layer{background:#10201799;backdrop-filter:blur(6px)}
+.btn{height:44px;border-radius:999px;padding:0 24px;font-size:12.5px;font-weight:600;letter-spacing:.02em}
+.btn:hover{transform:none}
+.btn-primary,.btn-primary:hover{background-color:var(--forest);background-image:linear-gradient(120deg,#1b3a2a 0 45%,#3f6b4e 55%,#1b3a2a);background-size:250% 100%;background-position:100% 0;transition:background-position .7s ease,box-shadow .3s}
+.btn-primary:hover{background-position:0 0;box-shadow:0 10px 24px #7f9c8255}
+.btn-secondary{background:#ffffffcc}
+.btn-secondary:hover{border-color:var(--sage);color:var(--forest)}
+.btn-danger{background:var(--danger)}
+.icon-btn,.bell,.org-pill,.date-chip,.status{border-radius:999px}
+.search{border-radius:999px;border-color:var(--line);background:#fff}
+.field input,.field select,.small-input{border-radius:14px;border-color:var(--line);background:#fbfcfa;height:44px}
+.field input:focus,.field select:focus,.search:focus-within{border-color:var(--sage);box-shadow:0 0 0 3px #7f9c8230}
+.password-field>div button{border-radius:0 13px 13px 0}
+.bell>i,.notif-dot{background:var(--sage)}
+
+/* Shell */
+.topbar,.store-header{background:#ffffffe6;backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.store-header{height:82px}
+.sidebar{background:linear-gradient(180deg,#fff,#f4f8f1);border-right:1px solid var(--line)}
+.side-brand{border-bottom:1px solid var(--line);margin-bottom:12px;padding-bottom:20px}
+.logo{box-shadow:0 0 0 3px #fff,0 0 0 4px var(--sage)}
+.logo-small{box-shadow:0 0 0 2px #fff,0 0 0 3px var(--sage)}
+.nav-item{border-radius:999px;color:#53665a;font-weight:500;height:42px}
+.nav-item:hover{background:var(--soft)}
+.nav-item.active{background:#dbe8d6;color:var(--forest);font-weight:600}
+.store-tabs a.active{border-bottom-color:var(--sage)}
+.avatar{background:var(--forest)}
+.page-intro h1:before,.section-head h2:before,.store-section h2:before{content:"";display:inline-block;width:13px;height:13px;border-radius:50% 50% 50% 0;transform:rotate(-45deg);background:linear-gradient(135deg,var(--peach),var(--sage));margin-right:14px;vertical-align:middle;position:relative;top:-2px}
+.kpi{border-radius:24px;background:linear-gradient(160deg,#fff,#f4f8f1)}
+.kpi strong,.kpi h3{font-family:var(--display);font-size:30px;font-weight:400}
+.timeline li.done i,.timeline li.done:before{background:var(--sage);border-color:var(--sage)}
+.timeline li.current i{box-shadow:0 0 0 4px #dbe8d6}
+
+/* Products: arched windows, gentle lift */
+.product-grid{gap:24px}
+.store-product,.product-grid>*{transition:box-shadow .4s ease,transform .4s ease}
+.store-product:hover,.product-grid>*:hover{transform:translateY(-5px);box-shadow:0 24px 48px #7f9c8233}
+.product-visual{overflow:hidden;border-radius:999px 999px 18px 18px}
+.product-visual img{transition:transform 1.1s cubic-bezier(.2,.7,.2,1)}
+.store-product:hover .product-visual img,.product-grid>*:hover .product-visual img{transform:scale(1.06)}
+.product-card-copy>span{color:#4f7358;letter-spacing:.16em}
+.product-card-copy h3{font-size:17px}
+
+/* Storefront hero: light, dewy, a glossy pearl with ripples */
+.store-hero{min-height:560px;isolation:isolate;background:radial-gradient(520px 400px at 76% 32%,#f8d9cb 0,transparent 70%),radial-gradient(480px 420px at 96% 95%,#cfe0cc 0,transparent 70%),linear-gradient(135deg,#f9faf5,#edf3e9);color:var(--ink)}
+.store-hero:before{content:"";position:absolute;z-index:-1;right:10vw;top:50%;width:380px;height:380px;margin-top:-190px;border-radius:50%;background:radial-gradient(circle at 32% 26%,#fff 0 5%,#fdeee6 14%,#f1c4b0 48%,#a9c5ad 100%);box-shadow:inset -24px -34px 70px #7f9c8266,0 40px 80px #7f9c8233}
+.store-hero:after{content:"";position:absolute;z-index:-1;right:calc(10vw - 90px);top:50%;bottom:auto;width:560px;height:560px;margin-top:-280px;border-radius:50%;font-size:0;color:transparent;border:1px solid #7f9c8244;box-shadow:0 0 0 44px #7f9c8212,0 0 0 45px #7f9c8230,0 0 0 100px #7f9c8209,0 0 0 101px #7f9c8220}
+.store-hero .eyebrow,.store-hero .eyebrow.light{color:#4f7358;letter-spacing:.26em}
+.store-hero h1,.store-hero h2{font-family:var(--display);color:var(--forest);font-size:72px;line-height:1.02;letter-spacing:-.01em;font-style:normal}
+.store-hero p{color:#4d5f52;font-size:15px;max-width:400px}
+.store-hero .btn,.store-hero a.btn{background:var(--forest);background-image:none;color:#fff;border-color:var(--forest)}
+.store-hero .btn:hover,.store-hero a.btn:hover{background:var(--sage);border-color:var(--sage);box-shadow:none}
+
+/* Sign-in: ripple panel with a glowing pearl, soft card */
+.auth-screen{grid-template-columns:50% 50%;background:var(--page)}
+.auth-aside{position:relative;overflow:hidden;padding:56px 64px;background:radial-gradient(560px 560px at 80% 86%,#d9a58f44,transparent 70%),repeating-radial-gradient(circle at 80% 86%,transparent 0 48px,#ffffff0f 48px 49px),linear-gradient(160deg,#1f4531,#0f1f16)}
+.auth-aside>*{position:relative;z-index:2}
+.auth-aside:before{content:"";position:absolute;z-index:1;right:80px;top:20%;width:300px;height:300px;border-radius:50%;background:radial-gradient(circle at 32% 26%,#fff 0 5%,#fdeee6 14%,#f1c4b0 50%,#8fae94 100%);box-shadow:inset -20px -28px 60px #1b3a2a55,0 0 90px #f1c4b055}
+.auth-aside:after{content:"";position:absolute;inset:22px;border:1px solid #cfe0cc3a;border-radius:30px;z-index:1;pointer-events:none}
+.auth-aside h1{font-size:58px;line-height:1.06;max-width:430px;color:#f4f7ef;animation:rise 1s cubic-bezier(.2,.7,.2,1) both}
+.auth-aside p{color:#b7c9ba;max-width:350px}
+.auth-stat{border-top:1px solid #ffffff22}
+.auth-stat b{color:var(--peach);font-size:34px}
+.auth-brand .logo{border-color:var(--sage)}
+.auth-main{background:radial-gradient(520px 420px at 85% 10%,#f8e3d9,transparent 70%),radial-gradient(480px 420px at 5% 95%,#dbe8d6,transparent 70%),var(--page)}
+.auth-main>div,.unified-login-card,.login-card,.signin-card{width:100%;max-width:450px;background:#ffffffd9;backdrop-filter:blur(10px);padding:46px 42px;border:1px solid #ffffff;border-radius:32px;box-shadow:0 30px 80px #1b3a2a1f;animation:rise .9s .15s cubic-bezier(.2,.7,.2,1) both}
+.auth-main .field>span{font-size:12px;font-weight:600;color:var(--forest)}
+.auth-main .btn-primary{height:52px}
+.auth-main a,.forgot{color:var(--forest)}
+.auth-main input[type=checkbox]{accent-color:var(--forest)}
+.google-btn-box{border-radius:999px}
+
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
